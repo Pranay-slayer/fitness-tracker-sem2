@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Diet plan recommendations, protein targets, calorie intake, and API-powered exercise suggestions.">
+  <meta property="og:title" content="AI Fitness Tracker Diet Planner">
+  <meta property="og:description" content="Fetch diet plans and exercise recommendations using asynchronous JavaScript and local JSON data.">
+  <title>AI Fitness Tracker & Progress Analyzer | Diet</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="diet">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">AI Fitness Tracker</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="workout.html">Workouts</a>
+        <a href="diet.html" aria-current="page">Diet</a>
+        <button id="themeToggle" class="theme-button" type="button" aria-label="Switch color theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="page-heading"><div><p class="section-tag">Diet Recommendation System</p><h1>Diet plans and exercise suggestions</h1></div></div>
+      <section class="dashboard-split">
+        <article class="card">
+          <p class="section-tag">Async Programming</p>
+          <h2>Recommended diet plans</h2>
+          <div class="inline-actions">
+            <button id="loadDietPlans" class="button button-primary" type="button">Fetch Diet Plans</button>
+            <button id="loadExercises" class="button button-secondary" type="button">Fetch Exercises</button>
+          </div>
+          <div id="dietPlanContainer" class="recommendation-grid"></div>
+        </article>
+        <article class="card">
+          <p class="section-tag">Nutrition Intelligence</p>
+          <h2>Your nutrition targets</h2>
+          <div id="dietTargets" class="analysis-result"></div>
+        </article>
+      </section>
+      <section class="section">
+        <article class="card">
+          <p class="section-tag">Food Database</p>
+          <h2>Diet history and meal suggestions</h2>
+          <div id="dietHistory" class="recommendation-grid"></div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-row"><p>Promises and Fetch API with local JSON-backed recommendations.</p></div></footer>
+  <script src="js/bmi.js"></script>
+  <script src="js/api.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Fitness dashboard with weekly and monthly progress, charts, and workout statistics.">
+  <meta property="og:title" content="AI Fitness Tracker Dashboard">
+  <meta property="og:description" content="Visual dashboard for workout consistency, calorie trends, streaks, and recommendations.">
+  <title>AI Fitness Tracker & Progress Analyzer | Dashboard</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="dashboard">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">AI Fitness Tracker</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html" aria-current="page">Dashboard</a>
+        <a href="workout.html">Workouts</a>
+        <a href="diet.html">Diet</a>
+        <button id="themeToggle" class="theme-button" type="button" aria-label="Switch color theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="page-heading">
+        <div>
+          <p class="section-tag">Progress Tracker</p>
+          <h1>Weekly and monthly performance</h1>
+        </div>
+        <div id="dashboardWelcome" class="welcome-chip">No profile saved</div>
+      </div>
+
+      <section class="dashboard-grid">
+        <article class="card dashboard-card"><span class="dashboard-kicker">Weekly Progress</span><h2 id="weeklyProgressValue">0%</h2><div class="progress-shell"><div id="weeklyProgressBar" class="progress-fill"></div></div><p id="weeklyProgressText">Log workouts to calculate consistency.</p></article>
+        <article class="card dashboard-card"><span class="dashboard-kicker">Monthly Progress</span><h2 id="monthlyProgressValue">0%</h2><div class="progress-shell"><div id="monthlyProgressBar" class="progress-fill accent"></div></div><p id="monthlyProgressText">Track 30-day training progress here.</p></article>
+        <article class="card dashboard-card"><span class="dashboard-kicker">Calories Goal</span><h2 id="calorieGoalValue">0 / 0</h2><div class="progress-shell"><div id="calorieGoalBar" class="progress-fill warning"></div></div><p id="calorieGoalText">Daily calorie goal updates from your profile.</p></article>
+        <article class="card dashboard-card"><span class="dashboard-kicker">Workout Streak</span><h2 id="streakValue">0 days</h2><p id="streakText">Maintain daily workout consistency.</p><div class="streak-dots" id="streakDots" aria-hidden="true"></div></article>
+      </section>
+
+      <section class="section dashboard-split">
+        <article class="card chart-card">
+          <div class="card-heading">
+            <div><p class="section-tag">Animated Charts</p><h2>Workout calories trend</h2></div>
+            <p id="consistencyValue" class="highlight-badge">Consistency: 0%</p>
+          </div>
+          <div id="barChart" class="bar-chart" aria-label="Animated weekly calorie chart"></div>
+        </article>
+        <article class="card chart-card">
+          <p class="section-tag">Statistics Dashboard</p>
+          <h2>Performance summary</h2>
+          <div id="statsDashboard" class="stats-dashboard"></div>
+          <div id="calendarGrid" class="calendar-grid" aria-label="Workout calendar"></div>
+        </article>
+      </section>
+
+      <section class="section dashboard-split">
+        <article class="card"><p class="section-tag">Priority Queue</p><h2>Highest priority workouts</h2><div id="priorityWorkouts" class="priority-list"></div></article>
+        <article class="card"><p class="section-tag">Recommendations</p><h2>Workout and diet insights</h2><div id="dashboardRecommendations" class="recommendation-grid"></div></article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-row"><p>Track weekly progress, monthly progress, and recommendation quality.</p></div></footer>
+  <script src="js/bmi.js"></script>
+  <script src="js/dataStructures.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,26 @@
+[
+  {
+    "name": "HIIT Sprint Intervals",
+    "description": "Explosive sprint intervals for fat loss and metabolic conditioning.",
+    "difficulty": "High",
+    "caloriesBurn": 520
+  },
+  {
+    "name": "Strength Foundation",
+    "description": "Compound lifts focused on hypertrophy and muscle gain.",
+    "difficulty": "Moderate",
+    "caloriesBurn": 410
+  },
+  {
+    "name": "Mobility Flow",
+    "description": "Joint mobility and active recovery for flexibility and injury prevention.",
+    "difficulty": "Low",
+    "caloriesBurn": 170
+  },
+  {
+    "name": "Cycling Endurance",
+    "description": "Steady-state cardio session to improve stamina and aerobic capacity.",
+    "difficulty": "Moderate",
+    "caloriesBurn": 460
+  }
+]

@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Workout planner, workout tracker, search algorithms, sorting visualizer, and data structure demos.">
+  <meta property="og:title" content="AI Fitness Tracker Workouts">
+  <meta property="og:description" content="Manage workouts and explore searching, sorting, hashing, queue, stack, linked list, and heap implementations.">
+  <title>AI Fitness Tracker & Progress Analyzer | Workouts</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Source+Sans+3:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-page="workout">
+  <a class="skip-link" href="#main-content">Skip to content</a>
+  <header class="site-header">
+    <nav class="navbar container" aria-label="Primary navigation">
+      <a class="brand" href="index.html">AI Fitness Tracker</a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="workout.html" aria-current="page">Workouts</a>
+        <a href="diet.html">Diet</a>
+        <button id="themeToggle" class="theme-button" type="button" aria-label="Switch color theme">Theme</button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="main-content" class="section">
+    <div class="container">
+      <div class="page-heading"><div><p class="section-tag">Workout Laboratory</p><h1>Track, search, sort, and structure workouts</h1></div></div>
+      <section class="dashboard-split">
+        <article class="card">
+          <p class="section-tag">DOM & Event Handling</p>
+          <h2>Workout manager</h2>
+          <form id="workoutForm" class="form-card" novalidate>
+            <div class="form-grid">
+              <label><span>Workout</span><input type="text" id="logWorkoutType" required aria-label="Workout name"></label>
+              <label><span>Duration</span><input type="number" id="logWorkoutDuration" min="10" required aria-label="Workout duration"></label>
+              <label><span>Calories</span><input type="number" id="logWorkoutCalories" min="10" required aria-label="Calories burned"></label>
+              <label>
+                <span>Difficulty</span>
+                <select id="logWorkoutDifficulty" aria-label="Workout difficulty">
+                  <option value="1">Low</option>
+                  <option value="2">Moderate</option>
+                  <option value="3">High</option>
+                </select>
+              </label>
+            </div>
+            <div class="inline-actions">
+              <button class="button button-primary" type="submit">Add Workout</button>
+              <button class="button button-secondary" id="undoWorkout" type="button">Undo Last</button>
+            </div>
+            <p id="workoutMessage" class="form-message" aria-live="polite"></p>
+          </form>
+          <div id="workoutList" class="workout-list"></div>
+        </article>
+        <article class="card">
+          <p class="section-tag">Searching Algorithms</p>
+          <h2>Search workout and food data</h2>
+          <div class="search-controls">
+            <input id="searchInput" type="text" placeholder="Search workouts, foods, exercises" aria-label="Search dataset">
+            <select id="searchType" aria-label="Search algorithm">
+              <option value="linear">Linear Search</option>
+              <option value="binary">Binary Search</option>
+            </select>
+            <button id="runSearch" class="button button-primary" type="button">Search</button>
+          </div>
+          <div id="searchResults" class="search-results"></div>
+        </article>
+      </section>
+
+      <section class="section dashboard-split">
+        <article class="card">
+          <p class="section-tag">Sorting Visualizer</p>
+          <h2>Algorithm animation</h2>
+          <div class="search-controls">
+            <select id="sortType" aria-label="Sorting algorithm">
+              <option value="bubble">Bubble Sort</option>
+              <option value="insertion">Insertion Sort</option>
+              <option value="selection">Selection Sort</option>
+              <option value="merge">Merge Sort</option>
+              <option value="quick">Quick Sort</option>
+            </select>
+            <button id="generateArray" class="button button-secondary" type="button">New Array</button>
+            <button id="startSort" class="button button-primary" type="button">Animate Sort</button>
+          </div>
+          <div id="sortVisualizer" class="sort-visualizer" aria-label="Sorting visualizer"></div>
+        </article>
+        <article class="card">
+          <p class="section-tag">Hashing & Schedule</p>
+          <h2>Hash table and queue overview</h2>
+          <div id="hashTableDisplay" class="code-panel"></div>
+          <div id="queueDisplay" class="queue-list"></div>
+        </article>
+      </section>
+    </div>
+  </main>
+
+  <footer class="site-footer"><div class="container footer-row"><p>Algorithms, data structures, and event-driven UI working together.</p></div></footer>
+  <script src="js/algorithms.js"></script>
+  <script src="js/dataStructures.js"></script>
+  <script src="js/progress.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

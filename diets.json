@@ -1,0 +1,20 @@
+[
+  {
+    "name": "Lean Cut Plan",
+    "goal": "lose",
+    "calories": 1800,
+    "meals": ["Oats with berries", "Grilled chicken salad", "Greek yogurt", "Salmon with vegetables"]
+  },
+  {
+    "name": "Muscle Gain Plan",
+    "goal": "gain",
+    "calories": 2800,
+    "meals": ["Egg and avocado toast", "Chicken rice bowl", "Protein smoothie", "Paneer pasta"]
+  },
+  {
+    "name": "Balanced Maintenance Plan",
+    "goal": "maintain",
+    "calories": 2200,
+    "meals": ["Fruit oatmeal", "Turkey wrap", "Nuts and yogurt", "Rice with tofu and vegetables"]
+  }
+]
